@@ -2,7 +2,7 @@
 * MongoDB extension version => 1.5.2
 * PHP 7.x
 * Redis server v=4.0.9
-## Installing _Ncc PHP Test app_
+## Installation
 * Create a new DB
 * Clone the project from github :
 **`git clone https://github.com/milexa-dev/ncc-php-test.git`**
