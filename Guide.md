@@ -12,14 +12,18 @@
 * Install Laravel Mongodb
 **`composer require jenssegers/mongodb`** 
 * Uncomment service provider for **Laravel Mongodb** from **`config/app.php`** **line 179** 
-* Once you’ve installed everything, copy .env.example to .env
-* Replace the following with your connection details from the **.env** file on the project root<br><br>
+* Once you’ve installed everything, copy **.env.example** to **.env**<br>
+**`php -r "file_exists('.env') || copy('.env.example', '.env');"`**<br>
+* Generate Security key using this command  **`php artisan key:generate --ansi`**
+* Replace the following from the **.env** file<br>
+**`DB_CONNECTION=mongodb`**<br>
 **`APP_URL={your_hostname}`**<br>
 **`DB_HOST={your_mongodb_server}`**<br>
 **`DB_PORT={your_mongodb_port}`**<br>
 **`DB_DATABASE={your_mongodb_db_name}`**<br>
 **`DB_USERNAME={your_mongodb_username}`**<br>
-**`DB_PASSWORD={your_mongodb_password}`**<br><br>
+**`DB_PASSWORD={your_mongodb_password}`**<br>
+**`CACHE_DRIVER=redis`**<br><br>
 * Run the migration from the project root using this command line :
 **`php artisan migrate`**
 * Import the CVE's file into mongodb database using Laravel command line
