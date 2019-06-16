@@ -31,7 +31,4 @@
 | GET | /cve/?limit=5             | http://**{your_hostname}**/api/cve/?limit=5  | Limit the number of results |
 | GET | /cve/?year=2000             | http://**{your_hostname}**/api/cve/?year=2000  | Return multiple CVE resources filtred by year of the vulnerabilities publishing |
 
-## Unit Test 
-
-
 
