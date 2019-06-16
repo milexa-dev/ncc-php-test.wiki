@@ -16,6 +16,11 @@
 **`DB_PASSWORD={your_mongodb_password}`**<br><br>
 * Run the migration from the project root using this command line :
 **`php artisan migrate`**
+* Import the CVE's file into mongodb database using Laravel command line
+**`php artisan import:cve`**
+> **Note:** 
+
+
 ## List of all endpoints
 
 | Method | Interface | Example | Description |
@@ -25,6 +30,8 @@
 | GET | /cve/?offset=100             | http://**{your_hostname}**/api/cve/?offset=100  | Return multiple CVE resources using offset parameter 100 |
 | GET | /cve/?limit=5             | http://**{your_hostname}**/api/cve/?limit=5  | Limit the number of results |
 | GET | /cve/?year=2000             | http://**{your_hostname}**/api/cve/?year=2000  | Return multiple CVE resources filtred by year of the vulnerabilities publishing |
+
+## Unit Test 
 
 
 
