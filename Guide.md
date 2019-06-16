@@ -1,5 +1,5 @@
 # Installation
-## Requirements
+## Software Requirements
 * MongoDB extension version => 1.5.2
 * PHP 7.x
 * Redis server v=4.0.9
@@ -7,6 +7,12 @@
 * Create a new DB
 * Clone the project from github :
 **`git clone https://github.com/milexa-dev/ncc-php-test.git`**
+* Run composer to install the dependencies
+**`composer install --no-interaction --ansi`**
+* Install Laravel Mongodb
+**`composer require jenssegers/mongodb`** 
+* Uncomment service provider for **Laravel Mongodb** from **`config/app.php`** **line 179** 
+* Once you’ve installed everything, copy .env.example to .env
 * Replace the following with your connection details from the **.env** file on the project root<br><br>
 **`APP_URL={your_hostname}`**<br>
 **`DB_HOST={your_mongodb_server}`**<br>
