@@ -1,4 +1,3 @@
-# Installation
 ## Software Requirements
 * MongoDB extension version => 1.5.2
 * PHP 7.x
