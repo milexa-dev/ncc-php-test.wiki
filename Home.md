@@ -25,12 +25,10 @@
 **`CACHE_DRIVER=redis`**<br><br>
 * Run the migration from the project root using this command line :
 **`php artisan migrate`**
+* Extract CVE's file **`storage/app/csv/cve.csv.zip`** into **`storage/app/csv/cve.csv`**
 * Import the CVE's file into mongodb database using Laravel command line
 **`php artisan import:cve`**
-> **Note:** 
-
-
-## List of all endpoints
+## List of available endpoints
 
 | Method | Interface | Example | Description |
 | ------ | --------- | ----------- | ----------- |
@@ -40,4 +38,8 @@
 | GET | /cve/?limit=5             | http://**{your_hostname}**/api/cve/?limit=5  | Limit the number of results |
 | GET | /cve/?year=2000             | http://**{your_hostname}**/api/cve/?year=2000  | Return multiple CVE resources filtred by year of the vulnerabilities publishing |
 
-
+## List of available Unit Test
+* **`phpunit --filter=cve_number_should_be_in_the_right_format`**
+* **`phpunit --filter=offset_should_not_be_string`**
+* **`phpunit --filter=limit_should_not_be_string_or_too_long`**
+* **`phpunit --filter=year_should_not_be_string_or_too_long`**
