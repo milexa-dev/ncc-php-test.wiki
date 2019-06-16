@@ -1,1 +1,30 @@
-# RESTful Technical Test
+# Installation
+## Requirements
+* MongoDB extension version => 1.5.2
+* PHP 7.x
+* Redis server v=4.0.9
+## Installing _Ncc PHP Test app_
+* Create a new DB
+* Clone the project from github :
+**`git clone https://github.com/milexa-dev/ncc-php-test.git`**
+* Replace the following with your connection details from the **.env** file on the project root<br><br>
+**`APP_URL={your_hostname}`**<br>
+**`DB_HOST={your_mongodb_server}`**<br>
+**`DB_PORT={your_mongodb_port}`**<br>
+**`DB_DATABASE={your_mongodb_db_name}`**<br>
+**`DB_USERNAME={your_mongodb_username}`**<br>
+**`DB_PASSWORD={your_mongodb_password}`**<br><br>
+* Run the migration from the project root using this command line :
+**`php artisan migrate`**
+## List of all endpoints
+
+| Method | Interface | Example | Description |
+| ------ | --------- | ----------- | ----------- |
+| GET | /cve/:cveNumber  | http://**{your_hostname}**/api/cve/CVE-2019-0001 | Return a single CVE resource |
+| GET | /cve             | http://**{your_hostname}**/api/cve  | Return multiple CVE resources using default values for offset, limit and year |
+| GET | /cve/?offset=100             | http://**{your_hostname}**/api/cve/?offset=100  | Return multiple CVE resources using offset parameter 100 |
+| GET | /cve/?limit=5             | http://**{your_hostname}**/api/cve/?limit=5  | Limit the number of results |
+| GET | /cve/?year=2000             | http://**{your_hostname}**/api/cve/?year=2000  | Return multiple CVE resources filtred by year of the vulnerabilities publishing |
+
+
+
